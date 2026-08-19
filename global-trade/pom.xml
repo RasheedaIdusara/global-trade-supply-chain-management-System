@@ -6,8 +6,9 @@
 
     <groupId>lk.globaltrade</groupId>
     <artifactId>global-trade</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
     <packaging>pom</packaging>
+
     <modules>
         <module>global-trade-core</module>
         <module>global-trade-ejb</module>
@@ -20,5 +21,28 @@
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>lk.globaltrade</groupId>
+            <artifactId>global-trade-core</artifactId>
+            <version>1.0</version>
+            <type>jar</type>
+        </dependency>
+        <dependency>
+            <groupId>lk.globaltrade</groupId>
+            <artifactId>global-trade-ejb</artifactId>
+            <version>1.0</version>
+            <type>ejb</type>
+        </dependency>
+        <dependency>
+            <groupId>lk.globaltrade</groupId>
+            <artifactId>global-trade-web</artifactId>
+            <version>1.0</version>
+            <type>war</type>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
 
 </project>

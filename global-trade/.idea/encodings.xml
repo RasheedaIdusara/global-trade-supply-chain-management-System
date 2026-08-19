@@ -3,6 +3,8 @@
   <component name="Encoding">
     <file url="file://$PROJECT_DIR$/global-trade-core/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/global-trade-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/global-trade-ear/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/global-trade-ear/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/global-trade-ejb/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/global-trade-ejb/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/global-trade-web/src/main/java" charset="UTF-8" />
