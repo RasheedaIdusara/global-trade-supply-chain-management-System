@@ -12,7 +12,7 @@ public class UserRoles implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
-    @Column(nullable = false, unique = true, length = 20)
+    @Column(nullable = false, unique = true, length = 30)
     private String role;
 
     public UserRoles(int id, String role) {

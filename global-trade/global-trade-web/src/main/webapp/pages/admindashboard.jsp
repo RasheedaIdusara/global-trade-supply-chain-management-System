@@ -83,13 +83,13 @@
         <!-- NAVIGATION -->
         <nav class="px-3 mt-5 space-y-1 text-sm font-medium">
 
-            <a href="admin-dashboard.html"
+            <a href="admindashboard.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-brand-50 text-brand-700 font-semibold">
                 <i class="fa-solid fa-chart-line w-4"></i>
                 Dashboard
             </a>
 
-            <a href="user-management.html"
+            <a href="usersmanagement.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-brand-700">
                 <i class="fa-solid fa-users w-4"></i>
                 User Management
@@ -122,12 +122,12 @@
 
         <!-- LOGOUT -->
         <div class="mt-auto p-4 border-t border-slate-100">
-            <a href="login.html"
+            <button onclick="logout();"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg
                       text-slate-500 hover:bg-rose-50 hover:text-rose-600 text-sm font-semibold">
                 <i class="fa-solid fa-right-from-bracket"></i>
                 Logout
-            </a>
+            </button>
         </div>
     </aside>
 
@@ -346,6 +346,7 @@
         document.getElementById('sidebar').classList.toggle('-translate-x-full');
     }
 </script>
+<script src="../assets/js/logout.js"></script>
 
 </body>
-</html>
+</html

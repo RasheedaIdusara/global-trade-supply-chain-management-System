@@ -26,6 +26,13 @@
             <version>10.0.0</version>
             <scope>provided</scope>
         </dependency>
+
+        <dependency>
+            <groupId>com.auth0</groupId>
+            <artifactId>java-jwt</artifactId>
+            <version>4.6.0</version>
+        </dependency>
+
         <dependency>
             <groupId>lk.globaltrade</groupId>
             <artifactId>global-trade-core</artifactId>
@@ -37,6 +44,7 @@
             <artifactId>global-trade-ejb</artifactId>
             <version>1.0</version>
             <type>ejb</type>
+            <scope>provided</scope>
         </dependency>
     </dependencies>
 

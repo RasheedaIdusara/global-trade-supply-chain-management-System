@@ -47,7 +47,7 @@
             <!-- LEFT -->
             <div class="flex items-center gap-4">
 
-                <a href="admin-dashboard.jsp"
+                <a href="admindashboard.jsp"
                    class="w-10 h-10 flex items-center justify-center
                           rounded-xl border border-slate-200
                           text-slate-500 hover:text-brand-600
@@ -86,7 +86,7 @@
 
                 </span>
 
-                <a href="admin-dashboard.jsp"
+                <a href="admindashboard.jsp"
                    class="hidden sm:flex items-center gap-2
                           px-4 py-2.5 rounded-xl
                           bg-slate-100 hover:bg-slate-200
@@ -427,350 +427,6 @@
                 <tbody id="userTableBody"
                        class="divide-y divide-slate-100">
 
-                <!-- USER 1 -->
-
-                <tr class="user-row hover:bg-slate-50 transition">
-
-                    <td class="px-6 py-4">
-
-                        <div class="flex items-center gap-3">
-
-                            <div class="w-9 h-9 rounded-lg
-                                        bg-blue-100
-                                        text-brand-700
-                                        flex items-center justify-center
-                                        font-bold text-xs">
-
-                                JD
-
-                            </div>
-
-                            <div>
-
-                                <p class="font-semibold text-sm
-                                          text-slate-900">
-
-                                    john.doe
-
-                                </p>
-
-                                <p class="text-[11px] text-slate-400">
-
-                                    USR-001
-
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-xs text-slate-500">
-
-                        john.doe@globaltrade.com
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="px-2.5 py-1
-                                     rounded-lg
-                                     bg-blue-50
-                                     text-blue-700
-                                     border border-blue-200
-                                     text-[10px]
-                                     font-bold">
-
-                            LOGISTICS_COORDINATOR
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="inline-flex items-center gap-2
-                                     px-2.5 py-1
-                                     rounded-full
-                                     bg-emerald-50
-                                     text-emerald-700
-                                     text-[10px]
-                                     font-bold">
-
-                            <span class="w-1.5 h-1.5
-                                         rounded-full bg-emerald-500"></span>
-
-                            ACTIVE
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4
-                               text-xs text-slate-400">
-
-                        01 Aug 2026
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-center">
-
-                        <button
-                                onclick="openStatusChangeModal('USR-001','john.doe','ACTIVE')"
-                                class="px-3 py-2
-                                   rounded-lg
-                                   bg-slate-100
-                                   hover:bg-slate-200
-                                   text-slate-700
-                                   text-xs font-semibold
-                                   transition">
-
-                            <i class="fa-solid fa-user-pen mr-1"></i>
-
-                            Change Status
-
-                        </button>
-
-                    </td>
-
-                </tr>
-
-
-                <!-- USER 2 -->
-
-                <tr class="user-row hover:bg-slate-50 transition">
-
-                    <td class="px-6 py-4">
-
-                        <div class="flex items-center gap-3">
-
-                            <div class="w-9 h-9 rounded-lg
-                                        bg-purple-100
-                                        text-purple-700
-                                        flex items-center justify-center
-                                        font-bold text-xs">
-
-                                SC
-
-                            </div>
-
-                            <div>
-
-                                <p class="font-semibold text-sm
-                                          text-slate-900">
-
-                                    sarah.customs
-
-                                </p>
-
-                                <p class="text-[11px] text-slate-400">
-
-                                    USR-002
-
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-xs text-slate-500">
-
-                        sarah@globaltrade.com
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="px-2.5 py-1
-                                     rounded-lg
-                                     bg-purple-50
-                                     text-purple-700
-                                     border border-purple-200
-                                     text-[10px]
-                                     font-bold">
-
-                            CUSTOMS_AGENT
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="inline-flex items-center gap-2
-                                     px-2.5 py-1
-                                     rounded-full
-                                     bg-emerald-50
-                                     text-emerald-700
-                                     text-[10px]
-                                     font-bold">
-
-                            <span class="w-1.5 h-1.5
-                                         rounded-full bg-emerald-500"></span>
-
-                            ACTIVE
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4
-                               text-xs text-slate-400">
-
-                        10 Aug 2026
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-center">
-
-                        <button
-                                onclick="openStatusChangeModal('USR-002','sarah.customs','ACTIVE')"
-                                class="px-3 py-2
-                                   rounded-lg
-                                   bg-slate-100
-                                   hover:bg-slate-200
-                                   text-slate-700
-                                   text-xs font-semibold
-                                   transition">
-
-                            <i class="fa-solid fa-user-pen mr-1"></i>
-
-                            Change Status
-
-                        </button>
-
-                    </td>
-
-                </tr>
-
-
-                <!-- USER 3 -->
-
-                <tr class="user-row hover:bg-slate-50 transition">
-
-                    <td class="px-6 py-4">
-
-                        <div class="flex items-center gap-3">
-
-                            <div class="w-9 h-9 rounded-lg
-                                        bg-amber-100
-                                        text-amber-700
-                                        flex items-center justify-center
-                                        font-bold text-xs">
-
-                                WM
-
-                            </div>
-
-                            <div>
-
-                                <p class="font-semibold text-sm
-                                          text-slate-900">
-
-                                    warehouse01
-
-                                </p>
-
-                                <p class="text-[11px] text-slate-400">
-
-                                    USR-003
-
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-xs text-slate-500">
-
-                        warehouse@globaltrade.com
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="px-2.5 py-1
-                                     rounded-lg
-                                     bg-amber-50
-                                     text-amber-700
-                                     border border-amber-200
-                                     text-[10px]
-                                     font-bold">
-
-                            WAREHOUSE_MANAGER
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4">
-
-                        <span class="inline-flex items-center gap-2
-                                     px-2.5 py-1
-                                     rounded-full
-                                     bg-rose-50
-                                     text-rose-700
-                                     text-[10px]
-                                     font-bold">
-
-                            <span class="w-1.5 h-1.5
-                                         rounded-full bg-rose-500"></span>
-
-                            INACTIVE
-
-                        </span>
-
-                    </td>
-
-
-                    <td class="px-6 py-4
-                               text-xs text-slate-400">
-
-                        15 Aug 2026
-
-                    </td>
-
-
-                    <td class="px-6 py-4 text-center">
-
-                        <button
-                                onclick="openStatusChangeModal('USR-003','warehouse01','INACTIVE')"
-                                class="px-3 py-2
-                                   rounded-lg
-                                   bg-slate-100
-                                   hover:bg-slate-200
-                                   text-slate-700
-                                   text-xs font-semibold
-                                   transition">
-
-                            <i class="fa-solid fa-user-pen mr-1"></i>
-
-                            Change Status
-
-                        </button>
-
-                    </td>
-
-                </tr>
-
                 </tbody>
 
             </table>
@@ -782,10 +438,7 @@
 </main>
 
 
-<!-- ========================================================= -->
 <!-- REGISTER USER MODAL -->
-<!-- ========================================================= -->
-
 <div id="registerModal"
      class="fixed inset-0 z-50 hidden
             bg-slate-900/50 backdrop-blur-sm
@@ -827,49 +480,59 @@
         </div>
 
 
-        <!-- FORM -->
+        <!-- FORM START -->
 
+        <!-- REGISTER FORM -->
         <form id="registerUserForm"
               onsubmit="handleUserRegistration(event)"
               class="p-6 space-y-4">
 
-
-            <!-- USERNAME -->
-
+            <!-- FIRST NAME -->
             <div>
-
-                <label class="block text-xs
-                              font-bold text-slate-700 mb-1.5">
-
-                    Username
-
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
+                    First Name
                 </label>
 
                 <input type="text"
-                       id="regUsername"
+                       id="regFirstName"
                        required
-                       placeholder="e.g. alex.warehouse"
+                       placeholder="e.g. Alex"
                        class="w-full bg-slate-50
-                              border border-slate-200
-                              rounded-xl px-4 py-3
-                              text-sm
-                              outline-none
-                              focus:bg-white
-                              focus:border-brand-500
-                              transition">
+                      border border-slate-200
+                      rounded-xl px-4 py-3
+                      text-sm
+                      outline-none
+                      focus:bg-white
+                      focus:border-brand-500
+                      transition">
+            </div>
 
+
+            <!-- LAST NAME -->
+            <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
+                    Last Name
+                </label>
+
+                <input type="text"
+                       id="regLastName"
+                       required
+                       placeholder="e.g. Perera"
+                       class="w-full bg-slate-50
+                      border border-slate-200
+                      rounded-xl px-4 py-3
+                      text-sm
+                      outline-none
+                      focus:bg-white
+                      focus:border-brand-500
+                      transition">
             </div>
 
 
             <!-- EMAIL -->
-
             <div>
-
-                <label class="block text-xs
-                              font-bold text-slate-700 mb-1.5">
-
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
                     Email Address
-
                 </label>
 
                 <input type="email"
@@ -877,26 +540,41 @@
                        required
                        placeholder="alex@globaltrade.com"
                        class="w-full bg-slate-50
-                              border border-slate-200
-                              rounded-xl px-4 py-3
-                              text-sm
-                              outline-none
-                              focus:bg-white
-                              focus:border-brand-500
-                              transition">
+                      border border-slate-200
+                      rounded-xl px-4 py-3
+                      text-sm
+                      outline-none
+                      focus:bg-white
+                      focus:border-brand-500
+                      transition">
+            </div>
 
+
+            <!-- MOBILE NUMBER -->
+            <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
+                    Mobile Number
+                </label>
+
+                <input type="tel"
+                       id="regMobileNumber"
+                       required
+                       placeholder="e.g. 0771234567"
+                       class="w-full bg-slate-50
+                      border border-slate-200
+                      rounded-xl px-4 py-3
+                      text-sm
+                      outline-none
+                      focus:bg-white
+                      focus:border-brand-500
+                      transition">
             </div>
 
 
             <!-- PASSWORD -->
-
             <div>
-
-                <label class="block text-xs
-                              font-bold text-slate-700 mb-1.5">
-
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
                     Initial Password
-
                 </label>
 
                 <input type="password"
@@ -905,107 +583,74 @@
                        minlength="8"
                        placeholder="Minimum 8 characters"
                        class="w-full bg-slate-50
-                              border border-slate-200
-                              rounded-xl px-4 py-3
-                              text-sm
-                              outline-none
-                              focus:bg-white
-                              focus:border-brand-500
-                              transition">
-
+                      border border-slate-200
+                      rounded-xl px-4 py-3
+                      text-sm
+                      outline-none
+                      focus:bg-white
+                      focus:border-brand-500
+                      transition">
             </div>
 
 
             <!-- ROLE -->
-
             <div>
-
-                <label class="block text-xs
-                              font-bold text-slate-700 mb-1.5">
-
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">
                     System Role
-
                 </label>
 
                 <select id="regRole"
                         required
                         class="w-full bg-slate-50
-                               border border-slate-200
-                               rounded-xl px-4 py-3
-                               text-sm
-                               outline-none
-                               focus:bg-white
-                               focus:border-brand-500
-                               transition">
-
-                    <option value="">
-                        Select a role
-                    </option>
-
-                    <option value="LOGISTICS_COORDINATOR">
-                        Logistics Coordinator
-                    </option>
-
-                    <option value="WAREHOUSE_MANAGER">
-                        Warehouse Manager
-                    </option>
-
-                    <option value="CUSTOMS_AGENT">
-                        Customs Agent
-                    </option>
-
-                    <option value="SUPPLIER">
-                        Supplier
-                    </option>
-
-                    <option value="ADMIN">
-                        Administrator
-                    </option>
+                       border border-slate-200
+                       rounded-xl px-4 py-3
+                       text-sm
+                       outline-none
+                       focus:bg-white
+                       focus:border-brand-500
+                       transition">
 
                 </select>
-
             </div>
 
 
             <!-- ACTIONS -->
-
-            <div class="pt-3
-                        flex items-center
-                        justify-end gap-3">
+            <div class="pt-3 flex items-center justify-end gap-3">
 
                 <button type="button"
                         onclick="toggleRegisterModal(false)"
                         class="px-4 py-2.5
-                               rounded-xl
-                               border border-slate-200
-                               text-sm font-semibold
-                               text-slate-600
-                               hover:bg-slate-50">
+                       rounded-xl
+                       border border-slate-200
+                       text-sm font-semibold
+                       text-slate-600
+                       hover:bg-slate-50">
 
                     Cancel
-
                 </button>
+
 
                 <button type="submit"
                         class="px-5 py-2.5
-                               rounded-xl
-                               bg-brand-600
-                               hover:bg-brand-700
-                               text-white
-                               text-sm font-semibold
-                               transition">
+                       rounded-xl
+                       bg-brand-600
+                       hover:bg-brand-700
+                       text-white
+                       text-sm font-semibold
+                       transition">
 
                     <i class="fa-solid fa-user-plus mr-1"></i>
 
                     Register User
-
                 </button>
 
             </div>
 
         </form>
 
-    </div>
+        <!-- FORM END -->
+
+</div>
 
 </div>
 
@@ -1187,27 +832,6 @@
 
     }
 
-
-    function saveStatusChange() {
-
-        const selectedStatus =
-            document.getElementById("newStatusSelect").value;
-
-        toggleStatusModal(false);
-
-        alert(
-            "User " + activeUserId +
-            " status changed to " +
-            selectedStatus
-        );
-
-    }
-
-
-    /* =========================================================
-       USER SEARCH
-       ========================================================= */
-
     function searchUsers() {
 
         const search =
@@ -1230,66 +854,8 @@
 
     }
 
-
-    /* =========================================================
-       REGISTER USER
-       ========================================================= */
-
-    function handleUserRegistration(event) {
-
-        event.preventDefault();
-
-        const username =
-            document.getElementById("regUsername").value;
-
-        const email =
-            document.getElementById("regEmail").value;
-
-        const role =
-            document.getElementById("regRole").value;
-
-        if (!role) {
-
-            alert("Please select a role.");
-
-            return;
-
-        }
-
-
-        /*
-         * UI prototype only.
-         *
-         * Later this form will send the data to:
-         *
-         * JSP
-         *   ↓
-         * JAX-RS Auth/User Resource
-         *   ↓
-         * EJB UserService
-         *   ↓
-         * JPA
-         *   ↓
-         * PostgreSQL
-         */
-
-
-        alert(
-            "User " +
-            username +
-            " registered successfully."
-        );
-
-
-        toggleRegisterModal(false);
-
-        document
-            .getElementById("registerUserForm")
-            .reset();
-
-    }
-
 </script>
+<script src="../assets/js/adminusersmanagement.js"></script>
 
 </body>
 </html>

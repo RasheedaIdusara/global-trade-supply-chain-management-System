@@ -141,42 +141,8 @@
     </div>
 </div>
 
-<!-- Custom Notification JS Script -->
-<script src="js/notification.js"></script>
-
-<script>
-    // Initialize Notification System
-    const notif = typeof Notification === 'function' ? Notification({
-        position: 'top-right',
-        duration: 4000,
-        maxOpened: 3
-    }) : null;
-
-    // Login Form Validation & Notification Example
-    document.getElementById('loginForm').addEventListener('submit', function (e) {
-        // Frontend validation / Testing logic
-        const username = document.getElementById('username').value;
-        const password = document.getElementById('password').value;
-        const role = document.getElementById('user_role').value;
-
-        if (!username || !password) {
-            e.preventDefault();
-            if (notif) {
-                notif.error({
-                    title: 'Authentication Error',
-                    message: 'Please fill in both Username and Password fields.'
-                });
-            }
-        } else {
-            // If demoing frontend notification on success:
-            // e.preventDefault();
-            // notif.success({
-            //     title: 'Success',
-            //     message: `Logging in as ${role}...`
-            // });
-        }
-    });
-</script>
+<script src="assets/js/login.js"></script>
 </body>
 </html>
+
 

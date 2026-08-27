@@ -3,6 +3,11 @@
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
         <jta-data-source>global_trade_resource</jta-data-source>
 
+        <!-- JPA Entities -->
+        <class>lk.globaltrade.entity.User</class>
+        <class>lk.globaltrade.entity.UserRoles</class>
+        <class>lk.globaltrade.entity.AuditLog</class>
+
         <properties>
             <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
             <property name="hibernate.show_sql" value="true"/>
@@ -13,3 +18,4 @@
         </properties>
     </persistence-unit>
 </persistence>
+

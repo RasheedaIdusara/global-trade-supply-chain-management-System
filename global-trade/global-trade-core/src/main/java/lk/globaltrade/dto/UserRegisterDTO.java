@@ -21,5 +21,10 @@ public record UserRegisterDTO (
     String password,
 
     @NotBlank
-    String mobileNumber
+    String mobileNumber,
+
+    int roleId
+
 ){}
+
+
