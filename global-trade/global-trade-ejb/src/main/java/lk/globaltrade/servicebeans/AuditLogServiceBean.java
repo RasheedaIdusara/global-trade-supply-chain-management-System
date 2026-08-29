@@ -1,6 +1,8 @@
 package lk.globaltrade.servicebeans;
 
 import jakarta.ejb.Stateless;
+import jakarta.ejb.TransactionAttribute;
+import jakarta.ejb.TransactionAttributeType;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 import lk.globaltrade.entity.AuditLog;

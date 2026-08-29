@@ -7,6 +7,12 @@
         <class>lk.globaltrade.entity.User</class>
         <class>lk.globaltrade.entity.UserRoles</class>
         <class>lk.globaltrade.entity.AuditLog</class>
+        <class>lk.globaltrade.entity.Country</class>
+        <class>lk.globaltrade.entity.Supplier</class>
+        <class>lk.globaltrade.entity.SupplierPerformance</class>
+        <class>lk.globaltrade.entity.Warehouse</class>
+        <class>lk.globaltrade.entity.Product</class>
+        <class>lk.globaltrade.entity.Inventory</class>
 
         <properties>
             <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>

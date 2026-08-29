@@ -107,7 +107,7 @@
                 Inventory
             </a>
 
-            <a href="#suppliers"
+            <a href="supplier-dashboard.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-brand-700">
                 <i class="fa-solid fa-handshake w-4"></i>
                 Suppliers
@@ -349,4 +349,4 @@
 <script src="../assets/js/logout.js"></script>
 
 </body>
-</html
+</html>
