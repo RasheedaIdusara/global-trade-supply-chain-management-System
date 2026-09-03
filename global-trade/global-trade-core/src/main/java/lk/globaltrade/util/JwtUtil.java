@@ -16,7 +16,7 @@ public class JwtUtil {
             Algorithm.HMAC256(SECRET);
 
     private static final long EXPIRATION_TIME =
-            15 * 60 * 1000; // 15 minutes
+            30 * 60 * 1000;
 
     public static String generateToken(String email, String role) {
 

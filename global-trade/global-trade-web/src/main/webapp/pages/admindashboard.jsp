@@ -95,16 +95,16 @@
                 User Management
             </a>
 
-            <a href="#shipments"
+            <a href="logistics-dashboard.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-brand-700">
                 <i class="fa-solid fa-truck-fast w-4"></i>
                 Shipments
             </a>
 
-            <a href="#inventory"
+            <a href="warehouse-dashboard.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-brand-700">
                 <i class="fa-solid fa-boxes-stacked w-4"></i>
-                Inventory
+                Warehouse and Inventory
             </a>
 
             <a href="supplier-dashboard.jsp"
@@ -113,17 +113,17 @@
                 Suppliers
             </a>
 
-            <a href="#audit"
+            <a href="customs-dashboard.jsp"
                class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-brand-700">
                 <i class="fa-solid fa-clipboard-list w-4"></i>
-                Audit Logs
+                Customs
             </a>
         </nav>
 
         <!-- LOGOUT -->
         <div class="mt-auto p-4 border-t border-slate-100">
             <button onclick="logout();"
-               class="flex items-center gap-3 px-3 py-2.5 rounded-lg
+                    class="flex items-center gap-3 px-3 py-2.5 rounded-lg
                       text-slate-500 hover:bg-rose-50 hover:text-rose-600 text-sm font-semibold">
                 <i class="fa-solid fa-right-from-bracket"></i>
                 Logout
@@ -170,55 +170,6 @@
                 </p>
             </div>
 
-            <!-- STAT CARDS -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-
-                <div class="bg-white rounded-xl border border-slate-200 p-5">
-                    <div class="flex items-center justify-between">
-                        <p class="text-xs font-semibold text-slate-500">Active Shipments</p>
-                        <div class="w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
-                            <i class="fa-solid fa-truck"></i>
-                        </div>
-                    </div>
-                    <p class="text-2xl font-extrabold text-slate-900 mt-3">42</p>
-                    <p class="text-[11px] text-slate-400 mt-1">Currently in transit</p>
-                </div>
-
-                <div class="bg-white rounded-xl border border-slate-200 p-5">
-                    <div class="flex items-center justify-between">
-                        <p class="text-xs font-semibold text-slate-500">Low Stock Items</p>
-                        <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
-                            <i class="fa-solid fa-box-open"></i>
-                        </div>
-                    </div>
-                    <p class="text-2xl font-extrabold text-slate-900 mt-3">08</p>
-                    <p class="text-[11px] text-amber-600 mt-1">Requires attention</p>
-                </div>
-
-                <div class="bg-white rounded-xl border border-slate-200 p-5">
-                    <div class="flex items-center justify-between">
-                        <p class="text-xs font-semibold text-slate-500">Pending Customs</p>
-                        <div class="w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
-                            <i class="fa-solid fa-file-circle-check"></i>
-                        </div>
-                    </div>
-                    <p class="text-2xl font-extrabold text-slate-900 mt-3">03</p>
-                    <p class="text-[11px] text-slate-400 mt-1">Awaiting clearance</p>
-                </div>
-
-                <div class="bg-white rounded-xl border border-slate-200 p-5">
-                    <div class="flex items-center justify-between">
-                        <p class="text-xs font-semibold text-slate-500">Active Suppliers</p>
-                        <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
-                            <i class="fa-solid fa-handshake"></i>
-                        </div>
-                    </div>
-                    <p class="text-2xl font-extrabold text-slate-900 mt-3">12</p>
-                    <p class="text-[11px] text-slate-400 mt-1">Registered suppliers</p>
-                </div>
-
-            </div>
-
             <!-- QUICK ACCESS -->
             <div>
                 <div class="flex items-center justify-between mb-3">
@@ -228,7 +179,7 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 
-                    <a href="user-management.html"
+                    <a href="usersmanagement.jsp"
                        class="bg-white border border-slate-200 rounded-xl p-4 hover:border-brand-500 hover:shadow-sm transition">
                         <i class="fa-solid fa-users text-brand-600"></i>
                         <h4 class="font-bold text-sm mt-3">User Management</h4>
@@ -237,7 +188,7 @@
                         </p>
                     </a>
 
-                    <a href="#shipments"
+                    <a href="logistics-dashboard.jsp"
                        class="bg-white border border-slate-200 rounded-xl p-4 hover:border-brand-500 hover:shadow-sm transition">
                         <i class="fa-solid fa-truck-fast text-blue-600"></i>
                         <h4 class="font-bold text-sm mt-3">Shipments</h4>
@@ -246,7 +197,7 @@
                         </p>
                     </a>
 
-                    <a href="#inventory"
+                    <a href="warehouse-dashboard.jsp"
                        class="bg-white border border-slate-200 rounded-xl p-4 hover:border-brand-500 hover:shadow-sm transition">
                         <i class="fa-solid fa-boxes-stacked text-amber-600"></i>
                         <h4 class="font-bold text-sm mt-3">Inventory</h4>
@@ -255,10 +206,10 @@
                         </p>
                     </a>
 
-                    <a href="#audit"
+                    <a href="customs-dashboard.jsp"
                        class="bg-white border border-slate-200 rounded-xl p-4 hover:border-brand-500 hover:shadow-sm transition">
                         <i class="fa-solid fa-clipboard-list text-purple-600"></i>
-                        <h4 class="font-bold text-sm mt-3">Audit Logs</h4>
+                        <h4 class="font-bold text-sm mt-3">Customs</h4>
                         <p class="text-xs text-slate-400 mt-1">
                             Review system actions recorded by interceptors.
                         </p>
@@ -278,7 +229,7 @@
                         </p>
                     </div>
 
-                    <a href="#audit"
+                    <a href="auditlogs.jsp"
                        class="text-xs font-semibold text-brand-600 hover:text-brand-700">
                         View Audit Logs
                     </a>
@@ -296,42 +247,17 @@
                         </tr>
                         </thead>
 
-                        <tbody class="divide-y divide-slate-100">
-                        <tr class="hover:bg-slate-50">
-                            <td class="px-5 py-3 font-semibold text-slate-700">Created Shipment</td>
-                            <td class="px-5 py-3">Logistics Officer</td>
-                            <td class="px-5 py-3">Shipments</td>
-                            <td class="px-5 py-3 text-slate-400">18:40</td>
-                            <td class="px-5 py-3">
-                                <span class="px-2 py-1 rounded bg-emerald-50 text-emerald-600 font-bold">
-                                    SUCCESS
-                                </span>
+                        <tbody class="divide-y divide-slate-100" id="recentActivityTableBody">
+
+                        <tr>
+                            <td colspan="5"
+                                class="px-5 py-8 text-center text-sm text-slate-400">
+
+                                Loading recent activity...
+
                             </td>
                         </tr>
 
-                        <tr class="hover:bg-slate-50">
-                            <td class="px-5 py-3 font-semibold text-slate-700">Updated Inventory</td>
-                            <td class="px-5 py-3">Warehouse Manager</td>
-                            <td class="px-5 py-3">Inventory</td>
-                            <td class="px-5 py-3 text-slate-400">18:45</td>
-                            <td class="px-5 py-3">
-                                <span class="px-2 py-1 rounded bg-emerald-50 text-emerald-600 font-bold">
-                                    SUCCESS
-                                </span>
-                            </td>
-                        </tr>
-
-                        <tr class="hover:bg-slate-50">
-                            <td class="px-5 py-3 font-semibold text-slate-700">Customs Update</td>
-                            <td class="px-5 py-3">Customs Officer</td>
-                            <td class="px-5 py-3">Customs</td>
-                            <td class="px-5 py-3 text-slate-400">18:50</td>
-                            <td class="px-5 py-3">
-                                <span class="px-2 py-1 rounded bg-amber-50 text-amber-600 font-bold">
-                                    PENDING
-                                </span>
-                            </td>
-                        </tr>
                         </tbody>
                     </table>
                 </div>
@@ -346,6 +272,7 @@
         document.getElementById('sidebar').classList.toggle('-translate-x-full');
     }
 </script>
+<script src="../assets/js/adminDashboard.js"></script>
 <script src="../assets/js/logout.js"></script>
 
 </body>

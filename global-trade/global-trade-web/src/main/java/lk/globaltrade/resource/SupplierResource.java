@@ -67,7 +67,7 @@ public class SupplierResource {
 
     @GET
     @Path("/getsuppliers")
-    @RolesAllowed({"ADMIN","SUPPLIER_COORDINATOR"})
+    @RolesAllowed({"ADMIN","SUPPLIER_COORDINATOR","WAREHOUSE_MANAGER"})
     public Response getAllSuppliers() {
 
         return Response

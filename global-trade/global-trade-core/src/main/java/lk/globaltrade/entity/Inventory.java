@@ -6,7 +6,17 @@ import java.io.Serializable;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "inventory")
+@Table(
+        name = "inventory",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        columnNames = {
+                                "warehouse_code",
+                                "product_code"
+                        }
+                )
+        }
+)
 public class Inventory implements Serializable {
 
     @Id

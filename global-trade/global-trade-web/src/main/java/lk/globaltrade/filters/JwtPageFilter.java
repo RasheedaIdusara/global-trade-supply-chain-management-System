@@ -181,13 +181,13 @@ public class JwtPageFilter implements Filter {
 
         return switch (role) {
 
-            case "ADMIN" -> page.equals("admindashboard.jsp") || page.equals("usersmanagement.jsp") || page.equals("supplier-dashboard.jsp") || page.equals("vendor-performance.jsp");
+            case "ADMIN" -> page.equals("admindashboard.jsp") || page.equals("usersmanagement.jsp") || page.equals("supplier-dashboard.jsp") || page.equals("vendor-performance.jsp") || page.equals("customs-dashboard.jsp") || page.equals("inventory-management.jsp") || page.equals("warehouse-dashboard.jsp") || page.equals("logistics-dashboard.jsp")  || page.equals("auditlogs.jsp");
 
             case "SUPPLIER_COORDINATOR" -> page.equals("supplier-dashboard.jsp") || page.equals("vendor-performance.jsp");
 
             case "LOGISTICS_COORDINATOR" -> page.equals("logistics-dashboard.jsp");
 
-            case "WAREHOUSE_MANAGER" -> page.equals("warehouse-dashboard.jsp");
+            case "WAREHOUSE_MANAGER" -> page.equals("warehouse-dashboard.jsp") || page.equals("inventory-management.jsp");
 
             case "CUSTOMS_AGENT" -> page.equals("customs-dashboard.jsp");
 

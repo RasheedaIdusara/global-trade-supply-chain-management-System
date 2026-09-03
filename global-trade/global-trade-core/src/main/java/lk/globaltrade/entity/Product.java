@@ -18,20 +18,17 @@ public class Product implements Serializable {
     @Column(nullable = false, length = 100)
     private String productName;
 
-    @Column(length = 100)
-    private String category;
-
     public Product() {
     }
 
     public Product(
             String productCode,
-            String productName,
-            String category
+            String productName
+
     ) {
         this.productCode = productCode;
         this.productName = productName;
-        this.category = category;
+
     }
 
     public String getProductCode() {
@@ -48,14 +45,6 @@ public class Product implements Serializable {
 
     public void setProductName(String productName) {
         this.productName = productName;
-    }
-
-    public String getCategory() {
-        return category;
-    }
-
-    public void setCategory(String category) {
-        this.category = category;
     }
 
 }

@@ -1,6 +1,7 @@
 package lk.globaltrade.entity;
 
 import jakarta.persistence.*;
+import lk.globaltrade.enums.WarehouseStatus;
 
 import java.io.Serializable;
 @Entity
@@ -23,23 +24,21 @@ public class Warehouse implements Serializable {
     private String location;
 
     @Column(nullable = false, length = 10)
-    private String status;
+    @Enumerated(EnumType.STRING)
+    private WarehouseStatus status;
 
     public Warehouse() {
     }
 
     public Warehouse(
-            String warehouseCode,
             String warehouseName,
             Country country,
-            String location,
-            String status
+            String location
+
     ) {
-        this.warehouseCode = warehouseCode;
         this.warehouseName = warehouseName;
         this.country = country;
         this.location = location;
-        this.status = status;
     }
 
     public String getWarehouseCode() {
@@ -74,11 +73,11 @@ public class Warehouse implements Serializable {
         this.location = location;
     }
 
-    public String getStatus() {
+    public WarehouseStatus getStatus() {
         return status;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(WarehouseStatus status) {
         this.status = status;
     }
 

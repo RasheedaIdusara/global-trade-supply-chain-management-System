@@ -13,6 +13,12 @@
         <class>lk.globaltrade.entity.Warehouse</class>
         <class>lk.globaltrade.entity.Product</class>
         <class>lk.globaltrade.entity.Inventory</class>
+        <class>lk.globaltrade.entity.SupplierProduct</class>
+        <class>lk.globaltrade.entity.PurchaseOrder</class>
+        <class>lk.globaltrade.entity.PurchaseOrderItem</class>
+        <class>lk.globaltrade.entity.Shipment</class>
+        <class>lk.globaltrade.entity.Carrier</class>
+        <class>lk.globaltrade.entity.Customs</class>
 
         <properties>
             <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
